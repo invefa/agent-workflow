@@ -34,6 +34,7 @@ agent-workflow（简称 AWF）为项目提供通用工作规范和可按需查�
 | 软件界面设计、控件选用或自定义控件 | [图形界面](standards/ui.md) |
 | 命令行语法、帮助、终端输出、TUI 或脚本接口 | [命令行工具](standards/cli.md) |
 | 文档、说明、命名或视觉表达 | [书写与组织](standards/writing.md) |
+| 润色文稿、调整语气或审阅一组相似材料 | [文稿审阅与润色](standards/prose_review.md) |
 | 建立长期项目、维护项目指令、记录或总结经验 | [项目维护](standards/project.md) |
 | 建立决策记录、交接文档或文档校验 | [决策记录与交接模板](templates/agent_notes/README.md) |
 | 准备验证、提交或交付 | [验证与交付](standards/delivery.md) |
